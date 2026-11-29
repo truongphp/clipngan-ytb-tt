@@ -6,10 +6,14 @@
       "genre": "trong_sinh",
       "book_number": 3,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 0,
-      "characters": [],
-      "plot_summary": "",
-      "last_cliffhanger": "",
+      "current_episode": 1,
+      "characters": [
+        "Lan - Người vợ trọng sinh đầy bản lĩnh",
+        "Hoàng - Người chồng phản bội hám tiền",
+        "Mai - Tiểu tam đầy mưu mô"
+      ],
+      "plot_summary": "Lan trọng sinh trở về đúng ngày ký đơn ly hôn. Thay vì đau khổ, cô bình thản ký đơn và lập kế hoạch trả thù. Cô phong tỏa tài sản của Hoàng và bắt đầu vạch trần bộ mặt thật của Mai. Tập 1 kết thúc với sự xuất hiện của một nhân vật bí ẩn đang theo dõi cô.",
+      "last_cliffhanger": "Khi Lan vừa rời khỏi ngôi nhà cũ, một người đàn ông lạ mặt xuất hiện, liệu đây là kẻ thù mới hay là đồng minh trong hành trình báo thù của cô?",
       "history": [
         {
           "book": 1,
@@ -60,6 +64,11 @@
           "book": 2,
           "episode": 5,
           "title": "Tập 5: Kẻ Chủ Mưu Thật Sự Là Ai? Tổng Công Công Khai, Báo Thù Đích Đáng"
+        },
+        {
+          "book": 3,
+          "episode": 1,
+          "title": "Vợ Cũ Trở Về: Khi Tiểu Tam Tưởng Mình Đã Thắng - Tập 1"
         }
       ]
     },
