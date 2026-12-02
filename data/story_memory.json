@@ -6,7 +6,7 @@
       "genre": "trong_sinh",
       "book_number": 3,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 2,
+      "current_episode": 3,
       "characters": [
         "Lan - Người vợ trọng sinh bản lĩnh",
         "Hoàng - Người chồng phản bội hám tiền",
@@ -14,7 +14,7 @@
         "Phong - Đồng minh bí ẩn"
       ],
       "plot_summary": "Lan gặp Phong và biết được Mai lừa đảo tài chính qua quỹ tiết kiệm. Cả hai lên kế hoạch phong tỏa thẻ và cổ phần của Hoàng ngay khi hắn đang đặt cọc tiệm váy cưới đắt đỏ cho Mai. Hoàng bị phá sản ngay lập tức, còn Mai hoảng loạn lộ ra manh mối về một kẻ bí ẩn chống lưng kiếp trước.",
-      "last_cliffhanger": "Mai gọi điện cho một bà chủ bí ẩn, tiết lộ cô ta chỉ là con cờ được thuê để tiêu diệt gia đình Lan từ kiếp trước.",
+      "last_cliffhanger": "",
       "history": [
         {
           "book": 1,
@@ -75,6 +75,11 @@
           "book": 3,
           "episode": 2,
           "title": "Trọng Sinh Báo Thù Tập 2: Bắt Quả Tang Chồng Tồi Đi Đặt Váy Cưới Cho Tiểu Tam"
+        },
+        {
+          "book": 3,
+          "episode": 3,
+          "title": "Tập 3: Bà Chủ Đứng Sau Mai Lộ Diện, Hoàng Quỳ Xuống Cầu Xin Lỗi"
         }
       ]
     },
