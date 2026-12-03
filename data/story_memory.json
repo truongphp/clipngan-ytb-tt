@@ -6,7 +6,7 @@
       "genre": "trong_sinh",
       "book_number": 3,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 3,
+      "current_episode": 4,
       "characters": [
         "Lan - Người vợ trọng sinh bản lĩnh",
         "Hoàng - Người chồng phản bội hám tiền",
@@ -80,6 +80,11 @@
           "book": 3,
           "episode": 3,
           "title": "Tập 3: Bà Chủ Đứng Sau Mai Lộ Diện, Hoàng Quỳ Xuống Cầu Xin Lỗi"
+        },
+        {
+          "book": 3,
+          "episode": 4,
+          "title": "Tiểu Tam Mất Tuổi Thọ? Lan Khống Hoảng Phát Hiện Sự Thật Kinh Hở - Tập 4"
         }
       ]
     },
