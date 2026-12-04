@@ -4,16 +4,11 @@
     "trong_sinh": {
       "name": "Trọng Sinh Báo Thù & Tiểu Tam",
       "genre": "trong_sinh",
-      "book_number": 3,
+      "book_number": 4,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 4,
-      "characters": [
-        "Lan - Người vợ trọng sinh bản lĩnh",
-        "Hoàng - Người chồng phản bội hám tiền",
-        "Mai - Tiểu tam mưu mô",
-        "Phong - Đồng minh bí ẩn"
-      ],
-      "plot_summary": "Lan gặp Phong và biết được Mai lừa đảo tài chính qua quỹ tiết kiệm. Cả hai lên kế hoạch phong tỏa thẻ và cổ phần của Hoàng ngay khi hắn đang đặt cọc tiệm váy cưới đắt đỏ cho Mai. Hoàng bị phá sản ngay lập tức, còn Mai hoảng loạn lộ ra manh mối về một kẻ bí ẩn chống lưng kiếp trước.",
+      "current_episode": 0,
+      "characters": [],
+      "plot_summary": "",
       "last_cliffhanger": "",
       "history": [
         {
@@ -85,6 +80,11 @@
           "book": 3,
           "episode": 4,
           "title": "Tiểu Tam Mất Tuổi Thọ? Lan Khống Hoảng Phát Hiện Sự Thật Kinh Hở - Tập 4"
+        },
+        {
+          "book": 3,
+          "episode": 5,
+          "title": "TRỌNG SINH BÁO THÙ: TRẢ HẾT NỢ MÁU, KẺ PHẢN BỘI NẰM DƯỚI GAI - TẬP 5"
         }
       ]
     },
