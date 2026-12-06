@@ -6,13 +6,13 @@
       "genre": "trong_sinh",
       "book_number": 4,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 1,
+      "current_episode": 2,
       "characters": [
         "Lan - Vợ trọng sinh",
         "Tuấn - Chồng bội bạc"
       ],
-      "plot_summary": "Lan trọng sinh về quá khứ đúng ngày cô bị chồng lừa ký giấy chuyển nhượng tài sản. Cô quyết định phản đòn bằng cách tố cáo hành vi gian lận tài chính của chồng ngay tại chỗ. Hắn bị bắt, nhưng Lan phát hiện ra ả tiểu tam đang âm mưu một kế hoạch lớn hơn cùng một kẻ đứng sau bí ẩn.",
-      "last_cliffhanger": "Một tin nhắn bí ẩn xuất hiện trên điện thoại của chồng cũ, tiết lộ rằng ả tiểu tam chỉ là quân cờ của một kẻ quyền lực hơn nhiều.",
+      "plot_summary": "Lan thành công đưa Tuấn vào vòng lao lý nhưng lại vô tình chạm trán với một thế lực quyền lực hơn đứng sau ả tiểu tam. Cô bắt đầu truy vết dòng tiền bất chính và bị kẻ địch theo dõi sát sao. Tập 2 kết thúc với cảnh báo đe dọa tính mạng khiến Lan rơi vào tình thế ngàn cân treo sợi tóc.",
+      "last_cliffhanger": "Kẻ đứng sau bí ẩn không chỉ biết mọi hành động của Lan mà còn gửi ảnh chụp cô ngay trong phòng riêng, chứng tỏ hắn đang ở rất gần cô.",
       "history": [
         {
           "book": 1,
@@ -93,6 +93,11 @@
           "book": 4,
           "episode": 1,
           "title": "Vợ Cũ Trở Về: Màn Trả Thù Đẫm Máu Đêm Chung Kết - Tập 1"
+        },
+        {
+          "book": 4,
+          "episode": 2,
+          "title": "Vợ Trọng Sinh Bóc Trần Bộ Mặt Thật Của Chồng Ngoại Tình - Tập 2"
         }
       ]
     },
