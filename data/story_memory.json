@@ -6,14 +6,14 @@
       "genre": "trong_sinh",
       "book_number": 4,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 3,
+      "current_episode": 4,
       "characters": [
         "Lan - Vợ trọng sinh",
         "Tuấn - Chồng bội bạc",
-        "Kẻ Bí Ẩn - Đối thủ trọng sinh"
+        "Kẻ Bí Ân - Trùm giấu mặt"
       ],
-      "plot_summary": "Lan phát hiện kẻ đang đe dọa mình cũng là một người trọng sinh từng hại chết cô ở kiếp trước. Hắn ép Lan phải giúp rửa tiền để đổi lấy sự an toàn. Lan giả vờ đồng ý để thu thập bằng chứng. Tập 3 kết thúc khi Lan nhận được email đe dọa từ chính địa chỉ của mình gửi từ tương lai.",
-      "last_cliffhanger": "Lan nhận được một email từ chính cô, nhưng là từ tương lai một năm sau, báo hiệu rằng kẻ bí ẩn kia có thể đang kiểm soát cả dòng thời gian của cô.",
+      "plot_summary": "Ở Tập 4, Lan lợi dụng chiêu bài rửa tiền cá độ bóng đá của Tuấn để phối hợp với công an giăng bẫy bắt sống hắn ngay tại nhà. Tuấn trắng tay và bị xích còng vào tay trong bản tin thời sự 24h. Tuy nhiên, vừa hạ gục chồng, Lan nhận được cuộc gọi từ Kẻ Bí Ân thật sự, tiết lộ lá thư từ tương lai chỉ là mồi nhử và hắn đang nắm giữ bản hợp đồng thế chấp toàn bộ tài sản gia đình cô.",
+      "last_cliffhanger": "Kẻ bí ẩn lộ diện ngoài cửa sổ, giơ cao bản hợp đồng thế chấp tài sản có chữ ký của người cha quá cố của Lan, đe dọa tước đoạt tất cả ở tập cuối.",
       "history": [
         {
           "book": 1,
@@ -104,6 +104,11 @@
           "book": 4,
           "episode": 3,
           "title": "SỐC: Kẻ Bám Đuôi Ngay Trong Phòng Ngủ – Trọng Sinh Báo Thù Tập 3"
+        },
+        {
+          "book": 4,
+          "episode": 4,
+          "title": "Lật Kèo Phút 89: Bắt Sống Chồng Bội Bạc Rửa Tiền Cá Độ | Trọng Sinh Báo Thù Tập 4"
         }
       ]
     },
