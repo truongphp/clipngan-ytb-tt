@@ -6,13 +6,14 @@
       "genre": "trong_sinh",
       "book_number": 4,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 2,
+      "current_episode": 3,
       "characters": [
         "Lan - Vợ trọng sinh",
-        "Tuấn - Chồng bội bạc"
+        "Tuấn - Chồng bội bạc",
+        "Kẻ Bí Ẩn - Đối thủ trọng sinh"
       ],
-      "plot_summary": "Lan thành công đưa Tuấn vào vòng lao lý nhưng lại vô tình chạm trán với một thế lực quyền lực hơn đứng sau ả tiểu tam. Cô bắt đầu truy vết dòng tiền bất chính và bị kẻ địch theo dõi sát sao. Tập 2 kết thúc với cảnh báo đe dọa tính mạng khiến Lan rơi vào tình thế ngàn cân treo sợi tóc.",
-      "last_cliffhanger": "Kẻ đứng sau bí ẩn không chỉ biết mọi hành động của Lan mà còn gửi ảnh chụp cô ngay trong phòng riêng, chứng tỏ hắn đang ở rất gần cô.",
+      "plot_summary": "Lan phát hiện kẻ đang đe dọa mình cũng là một người trọng sinh từng hại chết cô ở kiếp trước. Hắn ép Lan phải giúp rửa tiền để đổi lấy sự an toàn. Lan giả vờ đồng ý để thu thập bằng chứng. Tập 3 kết thúc khi Lan nhận được email đe dọa từ chính địa chỉ của mình gửi từ tương lai.",
+      "last_cliffhanger": "Lan nhận được một email từ chính cô, nhưng là từ tương lai một năm sau, báo hiệu rằng kẻ bí ẩn kia có thể đang kiểm soát cả dòng thời gian của cô.",
       "history": [
         {
           "book": 1,
@@ -98,6 +99,11 @@
           "book": 4,
           "episode": 2,
           "title": "Vợ Trọng Sinh Bóc Trần Bộ Mặt Thật Của Chồng Ngoại Tình - Tập 2"
+        },
+        {
+          "book": 4,
+          "episode": 3,
+          "title": "SỐC: Kẻ Bám Đuôi Ngay Trong Phòng Ngủ – Trọng Sinh Báo Thù Tập 3"
         }
       ]
     },
