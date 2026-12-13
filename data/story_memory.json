@@ -6,14 +6,15 @@
       "genre": "trong_sinh",
       "book_number": 5,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 1,
+      "current_episode": 2,
       "characters": [
         "Hà - Nữ chính trọng sinh báo thù",
-        "Hùng - Người chồng tham lam tệ bạc",
-        "Hương - Em gái nuôi tráo trở"
+        "Hùng - Người chồng gã tồi tham lam",
+        "Hương - Em gái nuôi tiểu tam",
+        "Chú Hai - Trùm cuối giấu mặt"
       ],
-      "plot_summary": "Hà trọng sinh về 3 năm trước đúng thời điểm Hùng lén chuyển 500 triệu quỹ công ty cho em gái nuôi là Hương. Biết trước âm mưu, Hà giả vờ thản nhiên rồi tung tin thanh tra tài chính đột xuất khiến Hùng hoảng loạn đòi lại tiền. Hương trót dùng tiền đặt cọc mua nhà riêng khiến mối quan hệ bất chính rạn nứt. Trước khi đi, Hà tiết lộ chính cô là người báo thanh tra. Vừa bước ra xe, Hà nhận được tin nhắn bí ẩn tiết lộ có kẻ giấu mặt khác đứng sau cái chết kiếp trước của cô.",
-      "last_cliffhanger": "Tin nhắn từ số máy ẩn danh tiết lộ kẻ hại chết Hà kiếp trước không chỉ có Hùng và Hương mà còn một trùm cuối đứng đằng sau.",
+      "plot_summary": "Trong Tập 2, Hà giải mã tin nhắn bí ẩn về lá số tử vi và đối mặt với Hùng. Sau khi khiến Hùng hoảng loạn, Hà tìm đến căn hộ của Hương và ép cô ta khai ra sự thật về loại thuốc độc bí mật. Hương tiết lộ Chú Hai - người chú quyền lực kính yêu của Hà - mới là kẻ giật dây toàn bộ âm mưu. Cuối tập, Chú Hai trực tiếp gọi video thách thức Hà, mở ra cuộc chiến sinh tử gia tộc.",
+      "last_cliffhanger": "Chú Hai trực tiếp gọi video tuyên chiến với Hà, tiết lộ chính ông ta là trùm cuối đứng sau cái chết kiếp trước và thách thức cô giữ lấy tính mạng.",
       "history": [
         {
           "book": 1,
@@ -119,6 +120,11 @@
           "book": 5,
           "episode": 1,
           "title": "Trọng Sinh Báo Thù Tập 1: Vạch Mặt Chồng Tệ Bạc Và Em Gái Nuôi Tráo Trở"
+        },
+        {
+          "book": 5,
+          "episode": 2,
+          "title": "Sự Thật Kinh Hoàng Về Cái Chết Kiếp Trước - Trọng Sinh Báo Thù Tập 2"
         }
       ]
     },
