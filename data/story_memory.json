@@ -6,15 +6,15 @@
       "genre": "trong_sinh",
       "book_number": 5,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 2,
+      "current_episode": 3,
       "characters": [
-        "Hà - Nữ chính trọng sinh báo thù",
-        "Hùng - Người chồng gã tồi tham lam",
-        "Hương - Em gái nuôi tiểu tam",
-        "Chú Hai - Trùm cuối giấu mặt"
+        "Hà - Nữ chính báo thù",
+        "Hùng - Chồng hèn nhát",
+        "Hương - Tiểu tam trơ trẽn",
+        "Chú Hai - Trùm cuối xảo quyệt"
       ],
-      "plot_summary": "Trong Tập 2, Hà giải mã tin nhắn bí ẩn về lá số tử vi và đối mặt với Hùng. Sau khi khiến Hùng hoảng loạn, Hà tìm đến căn hộ của Hương và ép cô ta khai ra sự thật về loại thuốc độc bí mật. Hương tiết lộ Chú Hai - người chú quyền lực kính yêu của Hà - mới là kẻ giật dây toàn bộ âm mưu. Cuối tập, Chú Hai trực tiếp gọi video thách thức Hà, mở ra cuộc chiến sinh tử gia tộc.",
-      "last_cliffhanger": "Chú Hai trực tiếp gọi video tuyên chiến với Hà, tiết lộ chính ông ta là trùm cuối đứng sau cái chết kiếp trước và thách thức cô giữ lấy tính mạng.",
+      "plot_summary": "Hà đối mặt với Chú Hai và dùng bằng chứng ghi âm để tố cáo ông ta. Chú Hai bị bắt nhưng để lại lời cảnh báo về bí mật trong di chúc của cha Hà. Hùng bị đưa ra ánh sáng, còn Hà bắt đầu hành trình tìm kiếm sự thật ẩn sau bức màn gia tộc.",
+      "last_cliffhanger": "Câu nói đầy ẩn ý của Chú Hai về di chúc của cha khiến Hà nhận ra cô chưa bao giờ thực sự hiểu về nguồn gốc của gia đình mình.",
       "history": [
         {
           "book": 1,
@@ -125,6 +125,11 @@
           "book": 5,
           "episode": 2,
           "title": "Sự Thật Kinh Hoàng Về Cái Chết Kiếp Trước - Trọng Sinh Báo Thù Tập 2"
+        },
+        {
+          "book": 5,
+          "episode": 3,
+          "title": "Tiểu Tam Cướp Tuổi Thọ: Chú Hai Lộ Diện - Tập 3 | Trọng Sinh Báo Thù"
         }
       ]
     },
