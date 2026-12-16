@@ -6,10 +6,14 @@
       "genre": "trong_sinh",
       "book_number": 6,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 0,
-      "characters": [],
-      "plot_summary": "",
-      "last_cliffhanger": "",
+      "current_episode": 1,
+      "characters": [
+        "Lan - Nữ chính trọng sinh",
+        "Hùng - Chồng tệ bạc",
+        "Ly - Tiểu tam mưu mô"
+      ],
+      "plot_summary": "Lan trọng sinh trở về quá khứ và quyết định không để bi kịch lặp lại. Cô đuổi thẳng chồng và nhân tình ra khỏi nhà ngay đêm đầu tiên. Lan bắt đầu kế hoạch báo thù bằng cách liên lạc với một đồng minh bí ẩn để nắm thóp công việc kinh doanh của chồng. Tập 1 kết thúc với sự nghi ngờ và những bước đi đầu tiên trong cuộc chiến giành lại công bằng.",
+      "last_cliffhanger": "Lan đã gọi cho một người đàn ông bí ẩn, người nắm giữ những bí mật có thể hủy hoại sự nghiệp của chồng cô, nhưng cô vẫn chưa biết liệu người này có thực sự tin tưởng mình hay không.",
       "history": [
         {
           "book": 1,
@@ -135,6 +139,11 @@
           "book": 5,
           "episode": 5,
           "title": "TẬP 5: TRÙM CUỐI LỘ DIỆN, LẬT TẨY ÂM MƯU CỦA KẺ GIẬT DÂY SAU LƯNG | AUDIO ĐI NGỦ"
+        },
+        {
+          "book": 6,
+          "episode": 1,
+          "title": "Trọng Sinh Báo Thù: Tôi Tận Mắt Thấy Chồng Cùng Tiểu Tam Ân Ái - Tập 1"
         }
       ]
     },
