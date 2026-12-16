@@ -4,16 +4,12 @@
     "trong_sinh": {
       "name": "Trọng Sinh Báo Thù & Tiểu Tam",
       "genre": "trong_sinh",
-      "book_number": 5,
+      "book_number": 6,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 4,
-      "characters": [
-        "Hà - Nữ chính báo thù",
-        "Hùng - Chồng hèn nhát",
-        "Chú Hai - Trùm cuối xảo quyệt"
-      ],
-      "plot_summary": "Hà phát hiện ra mình là con nợ kế thừa thay vì là người thừa kế tập đoàn. Cô tìm thấy bằng chứng cho thấy cha mình luôn căm ghét cô. Tuy nhiên, Hà kịp lật kèo khi phát hiện ra một công ty con mà chú Hai không hề hay biết. Cô bắt đầu nắm quyền kiểm soát thực sự trong khi một bóng đen bí ẩn xuất hiện.",
-      "last_cliffhanger": "Một bóng đen bí ẩn lướt qua cửa sổ, tiết lộ rằng chú Hai chỉ là con cờ, còn kẻ thù thực sự vẫn đang theo dõi từng bước đi của Hà.",
+      "current_episode": 0,
+      "characters": [],
+      "plot_summary": "",
+      "last_cliffhanger": "",
       "history": [
         {
           "book": 1,
@@ -134,6 +130,11 @@
           "book": 5,
           "episode": 4,
           "title": "TẬP 4: BÍ MẬT DI CHÚC VÀ CÚ LẬT KÈO CHẤN ĐỘNG TRONG GIA TỘC"
+        },
+        {
+          "book": 5,
+          "episode": 5,
+          "title": "TẬP 5: TRÙM CUỐI LỘ DIỆN, LẬT TẨY ÂM MƯU CỦA KẺ GIẬT DÂY SAU LƯNG | AUDIO ĐI NGỦ"
         }
       ]
     },
