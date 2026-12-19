@@ -6,14 +6,14 @@
       "genre": "trong_sinh",
       "book_number": 6,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 2,
+      "current_episode": 3,
       "characters": [
-        "Lan - Nữ chính trọng sinh",
-        "Hùng - Chồng tệ bạc",
-        "Ly - Tiểu tam mưu mô"
+        "Lan - Nữ chính trọng sinh quyết đoán",
+        "Hùng - Chồng tệ bạc đang sụp đổ",
+        "Ly - Tiểu tam mưu mô bị vạch trần"
       ],
-      "plot_summary": "Lan trọng sinh trở về quá khứ và quyết định không để bi kịch lặp lại. Cô đuổi thẳng chồng và nhân tình ra khỏi nhà ngay đêm đầu tiên. Lan bắt đầu kế hoạch báo thù bằng cách liên lạc với một đồng minh bí ẩn để nắm thóp công việc kinh doanh của chồng. Tập 1 kết thúc với sự nghi ngờ và những bước đi đầu tiên trong cuộc chiến giành lại công bằng.",
-      "last_cliffhanger": "",
+      "plot_summary": "Lan thành công khiến Hùng và Ly thân bại danh liệt bằng cách phanh phui âm mưu chiếm đoạt tài sản. Tuy nhiên, sau khi đuổi được họ, cô phát hiện ra một tin nhắn lạ cho thấy mình đang bị một kẻ giấu mặt lợi dụng. Kế hoạch báo thù của Lan đối mặt với nguy cơ bị kẻ thứ ba đứng sau thao túng. Một bí ẩn mới bắt đầu mở ra ở cuối tập.",
+      "last_cliffhanger": "Lan phát hiện ra mình đang bị một kẻ bí ẩn theo dõi và lợi dụng để thực hiện một kế hoạch báo thù lớn hơn, đẩy cô vào tình thế nguy hiểm không lường trước được.",
       "history": [
         {
           "book": 1,
@@ -149,6 +149,11 @@
           "book": 6,
           "episode": 2,
           "title": "Tập 2: Đêm Định Mệnh - Lan Đối Đầu Với Hùng và Bí Ẩn Ly"
+        },
+        {
+          "book": 6,
+          "episode": 3,
+          "title": "TẬP 3: Màn Kịch Vụng Về Của Tiểu Tam Và Cái Kết Đắng Cho Gã Chồng Tệ Bạc"
         }
       ]
     },
