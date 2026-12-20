@@ -6,14 +6,14 @@
       "genre": "trong_sinh",
       "book_number": 6,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 3,
+      "current_episode": 4,
       "characters": [
-        "Lan - Nữ chính trọng sinh quyết đoán",
-        "Hùng - Chồng tệ bạc đang sụp đổ",
-        "Ly - Tiểu tam mưu mô bị vạch trần"
+        "Lan - Nữ chính",
+        "Hùng - Chồng cũ",
+        "Kẻ giấu mặt - Phản diện bí ẩn"
       ],
-      "plot_summary": "Lan thành công khiến Hùng và Ly thân bại danh liệt bằng cách phanh phui âm mưu chiếm đoạt tài sản. Tuy nhiên, sau khi đuổi được họ, cô phát hiện ra một tin nhắn lạ cho thấy mình đang bị một kẻ giấu mặt lợi dụng. Kế hoạch báo thù của Lan đối mặt với nguy cơ bị kẻ thứ ba đứng sau thao túng. Một bí ẩn mới bắt đầu mở ra ở cuối tập.",
-      "last_cliffhanger": "Lan phát hiện ra mình đang bị một kẻ bí ẩn theo dõi và lợi dụng để thực hiện một kế hoạch báo thù lớn hơn, đẩy cô vào tình thế nguy hiểm không lường trước được.",
+      "plot_summary": "Lan đã đuổi được Hùng và Ly nhưng phát hiện mình bị kẻ giấu mặt lợi dụng để chiếm đoạt tài sản. Hùng cảnh báo cô về quả bom nổ chậm trong nhà. Lan tìm thấy hợp đồng ma trong két sắt và nhận ra mình bị cài bẫy pháp lý. Cuối tập, cô đối mặt với kẻ bí ẩn ngay tại nhà mình.",
+      "last_cliffhanger": "Kẻ giấu mặt quay lại, để lộ gương mặt là một người mà Lan không bao giờ ngờ tới.",
       "history": [
         {
           "book": 1,
@@ -154,6 +154,11 @@
           "book": 6,
           "episode": 3,
           "title": "TẬP 3: Màn Kịch Vụng Về Của Tiểu Tam Và Cái Kết Đắng Cho Gã Chồng Tệ Bạc"
+        },
+        {
+          "book": 6,
+          "episode": 4,
+          "title": "Vực Thẳm Của Lòng Tham: Kẻ Giật Dây Sau Lưng Tôi Là Ai? - Tập 4"
         }
       ]
     },
