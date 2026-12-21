@@ -4,16 +4,12 @@
     "trong_sinh": {
       "name": "Trọng Sinh Báo Thù & Tiểu Tam",
       "genre": "trong_sinh",
-      "book_number": 6,
+      "book_number": 7,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 4,
-      "characters": [
-        "Lan - Nữ chính",
-        "Hùng - Chồng cũ",
-        "Kẻ giấu mặt - Phản diện bí ẩn"
-      ],
-      "plot_summary": "Lan đã đuổi được Hùng và Ly nhưng phát hiện mình bị kẻ giấu mặt lợi dụng để chiếm đoạt tài sản. Hùng cảnh báo cô về quả bom nổ chậm trong nhà. Lan tìm thấy hợp đồng ma trong két sắt và nhận ra mình bị cài bẫy pháp lý. Cuối tập, cô đối mặt với kẻ bí ẩn ngay tại nhà mình.",
-      "last_cliffhanger": "Kẻ giấu mặt quay lại, để lộ gương mặt là một người mà Lan không bao giờ ngờ tới.",
+      "current_episode": 0,
+      "characters": [],
+      "plot_summary": "",
+      "last_cliffhanger": "",
       "history": [
         {
           "book": 1,
@@ -159,6 +155,11 @@
           "book": 6,
           "episode": 4,
           "title": "Vực Thẳm Của Lòng Tham: Kẻ Giật Dây Sau Lưng Tôi Là Ai? - Tập 4"
+        },
+        {
+          "book": 6,
+          "episode": 5,
+          "title": "KẺ ĐỨNG SAU CUỐI CÙNG LỘ MẶT: BÀI HỌC ĐẮT GIÁ CHO KẺ PHẢN BỘI | TẬP 5/5"
         }
       ]
     },
