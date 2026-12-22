@@ -6,10 +6,14 @@
       "genre": "trong_sinh",
       "book_number": 7,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 0,
-      "characters": [],
-      "plot_summary": "",
-      "last_cliffhanger": "",
+      "current_episode": 1,
+      "characters": [
+        "Lan Anh - Người vợ trọng sinh báo thù",
+        "Minh - Gã chồng phản bội",
+        "Linh - Tiểu tam mưu mô"
+      ],
+      "plot_summary": "Lan Anh trọng sinh vào đúng ngày kỷ niệm cưới. Cô quyết định thay đổi số phận bằng cách nắm thóp kẻ trợ lý phản chủ và dằn mặt cô bồ nhí Linh. Tuy nhiên, một tin nhắn lạ xuất hiện ở cuối tập phim hé lộ rằng không chỉ mình cô được sống lại, mở ra một cuộc chiến tâm lý đầy bất ngờ.",
+      "last_cliffhanger": "Một tin nhắn bí ẩn gửi đến khẳng định có người khác cũng đã trọng sinh, khiến mục tiêu báo thù của Lan Anh trở nên nguy hiểm hơn bao giờ hết.",
       "history": [
         {
           "book": 1,
@@ -160,6 +164,11 @@
           "book": 6,
           "episode": 5,
           "title": "KẺ ĐỨNG SAU CUỐI CÙNG LỘ MẶT: BÀI HỌC ĐẮT GIÁ CHO KẺ PHẢN BỘI | TẬP 5/5"
+        },
+        {
+          "book": 7,
+          "episode": 1,
+          "title": "SỐNG LẠI KIẾP NÀY: VỢ CŨ BÁO THÙ, TIỂU TAM CÚI ĐẦU TRẢ GIÁ - TẬP 1"
         }
       ]
     },
