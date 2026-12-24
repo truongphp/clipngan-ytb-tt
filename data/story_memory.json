@@ -6,14 +6,15 @@
       "genre": "trong_sinh",
       "book_number": 7,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 2,
+      "current_episode": 3,
       "characters": [
-        "Lan Anh - Vợ trọng sinh",
+        "Lan Anh - Nữ chính trọng sinh",
         "Minh - Chồng phản bội",
-        "Linh - Tiểu tam"
+        "Linh - Tiểu tam",
+        "Bác Năm - Người bí ẩn"
       ],
-      "plot_summary": "Lan Anh phát hiện có kẻ khác cũng trọng sinh và đang gửi tin nhắn đe dọa. Cô quyết định phản đòn, khiến Minh và Linh hoang mang trong bữa tiệc. Tuy nhiên, một nhân vật bí ẩn khác bất ngờ xuất hiện, đẩy Lan Anh vào tình thế ngàn cân treo sợi tóc.",
-      "last_cliffhanger": "Một nhân vật bí ẩn, người mà Lan Anh tin tưởng nhất, đột ngột xuất hiện ở phòng thay đồ, hé lộ sự thật rằng cuộc chiến không chỉ có 3 người.",
+      "plot_summary": "Lan Anh phát hiện bác quản gia cũng là người trọng sinh và đang âm thầm giúp cô. Cô công khai bằng chứng Minh và Linh làm ăn phi pháp ngay trong bữa tiệc. Tuy nhiên, bố chồng cô bất ngờ xuất hiện và hé lộ bản thân là kẻ đứng sau mọi âm mưu. Lan Anh nhận ra mình đang bị dẫn dắt vào một cái bẫy lớn hơn.",
+      "last_cliffhanger": "Bố chồng Lan Anh xuất hiện với nụ cười bí hiểm, hé lộ ông ta mới là kẻ chủ mưu thật sự đứng sau tất cả, biến chiến thắng của Lan Anh thành một cái bẫy chết người.",
       "history": [
         {
           "book": 1,
@@ -174,6 +175,11 @@
           "book": 7,
           "episode": 2,
           "title": "Vợ Trọng Sinh, Chồng Cũng Trọng Sinh: Cuộc Chiến Ngầm Đẫm Máu | Tập 2"
+        },
+        {
+          "book": 7,
+          "episode": 3,
+          "title": "Tiểu tam tới công chuyện: Kẻ thứ 4 xuất hiện đầy ma mị - Tập 3"
         }
       ]
     },
