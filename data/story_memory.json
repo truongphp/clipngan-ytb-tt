@@ -6,15 +6,15 @@
       "genre": "trong_sinh",
       "book_number": 7,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 3,
+      "current_episode": 4,
       "characters": [
-        "Lan Anh - Nữ chính trọng sinh",
-        "Minh - Chồng phản bội",
-        "Linh - Tiểu tam",
-        "Bác Năm - Người bí ẩn"
+        "Lan Anh - Nữ chính trọng sinh quyết tâm báo thù",
+        "Minh - Chồng phản bội yếu đuối",
+        "Linh - Tiểu tam mưu mô",
+        "Bác Năm - Người bí ẩn giúp đỡ Lan Anh"
       ],
-      "plot_summary": "Lan Anh phát hiện bác quản gia cũng là người trọng sinh và đang âm thầm giúp cô. Cô công khai bằng chứng Minh và Linh làm ăn phi pháp ngay trong bữa tiệc. Tuy nhiên, bố chồng cô bất ngờ xuất hiện và hé lộ bản thân là kẻ đứng sau mọi âm mưu. Lan Anh nhận ra mình đang bị dẫn dắt vào một cái bẫy lớn hơn.",
-      "last_cliffhanger": "Bố chồng Lan Anh xuất hiện với nụ cười bí hiểm, hé lộ ông ta mới là kẻ chủ mưu thật sự đứng sau tất cả, biến chiến thắng của Lan Anh thành một cái bẫy chết người.",
+      "plot_summary": "Lan Anh bị bố chồng phơi bày bộ mặt thật là kẻ chủ mưu phía sau mọi âm mưu của Minh và Linh. Cô cùng Bác Năm rơi vào vòng vây nguy hiểm khi biết mình đang bị truy sát. Tuy nhiên, một nhân vật bí ẩn xuất hiện qua tin nhắn, nắm giữ bằng chứng giết người của bố chồng Lan Anh. Cuộc chiến sinh tồn chính thức bắt đầu.",
+      "last_cliffhanger": "Người bí ẩn nhắn tin cho Lan Anh là ai, và liệu bằng chứng giết người đó có thật sự đủ để lật đổ đế chế của bố chồng cô?",
       "history": [
         {
           "book": 1,
@@ -180,6 +180,11 @@
           "book": 7,
           "episode": 3,
           "title": "Tiểu tam tới công chuyện: Kẻ thứ 4 xuất hiện đầy ma mị - Tập 3"
+        },
+        {
+          "book": 7,
+          "episode": 4,
+          "title": "Tập 4: Bố Chồng Là Trùm Cuối, Màn Lật Mặt Khiến Tôi Chết Lặng | Audio Đi Ngủ"
         }
       ]
     },
