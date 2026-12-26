@@ -4,17 +4,12 @@
     "trong_sinh": {
       "name": "Trọng Sinh Báo Thù & Tiểu Tam",
       "genre": "trong_sinh",
-      "book_number": 7,
+      "book_number": 8,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 4,
-      "characters": [
-        "Lan Anh - Nữ chính trọng sinh quyết tâm báo thù",
-        "Minh - Chồng phản bội yếu đuối",
-        "Linh - Tiểu tam mưu mô",
-        "Bác Năm - Người bí ẩn giúp đỡ Lan Anh"
-      ],
-      "plot_summary": "Lan Anh bị bố chồng phơi bày bộ mặt thật là kẻ chủ mưu phía sau mọi âm mưu của Minh và Linh. Cô cùng Bác Năm rơi vào vòng vây nguy hiểm khi biết mình đang bị truy sát. Tuy nhiên, một nhân vật bí ẩn xuất hiện qua tin nhắn, nắm giữ bằng chứng giết người của bố chồng Lan Anh. Cuộc chiến sinh tồn chính thức bắt đầu.",
-      "last_cliffhanger": "Người bí ẩn nhắn tin cho Lan Anh là ai, và liệu bằng chứng giết người đó có thật sự đủ để lật đổ đế chế của bố chồng cô?",
+      "current_episode": 0,
+      "characters": [],
+      "plot_summary": "",
+      "last_cliffhanger": "",
       "history": [
         {
           "book": 1,
@@ -185,6 +180,11 @@
           "book": 7,
           "episode": 4,
           "title": "Tập 4: Bố Chồng Là Trùm Cuối, Màn Lật Mặt Khiến Tôi Chết Lặng | Audio Đi Ngủ"
+        },
+        {
+          "book": 7,
+          "episode": 5,
+          "title": "Tiểu Tam Tới Công Chuyện: Trả Giá Đắt Cho Sự Phản Bội - Tập 5 (Kết)"
         }
       ]
     },
