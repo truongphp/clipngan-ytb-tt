@@ -6,10 +6,14 @@
       "genre": "trong_sinh",
       "book_number": 8,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 0,
-      "characters": [],
-      "plot_summary": "",
-      "last_cliffhanger": "",
+      "current_episode": 1,
+      "characters": [
+        "Lan - Người vợ trọng sinh",
+        "Hùng - Người chồng bội bạc",
+        "Mai - Tiểu tam mưu mô"
+      ],
+      "plot_summary": "Lan trọng sinh quay lại quá khứ, quyết tâm vạch trần bộ mặt thật của chồng và tiểu tam. Cô sử dụng bằng chứng thu thập được để khiến họ tự tàn sát lẫn nhau ngay trong đêm chung kết bóng đá. Tuy nhiên, một nhân vật bí ẩn xuất hiện cho thấy kế hoạch báo thù của Lan vẫn còn những lỗ hổng chết người.",
+      "last_cliffhanger": "Một giọng nói lạ xuất hiện sau khi Lan rời đi, tiết lộ rằng kẻ chủ mưu thực sự đứng sau tiểu tam vẫn chưa lộ diện và đang nhắm vào cô.",
       "history": [
         {
           "book": 1,
@@ -185,6 +189,11 @@
           "book": 7,
           "episode": 5,
           "title": "Tiểu Tam Tới Công Chuyện: Trả Giá Đắt Cho Sự Phản Bội - Tập 5 (Kết)"
+        },
+        {
+          "book": 8,
+          "episode": 1,
+          "title": "Vợ Cũ Trọng Sinh: Màn Trả Thù Đẫm Máu Đêm Chung Kết - Tập 1"
         }
       ]
     },
