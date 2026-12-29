@@ -6,15 +6,16 @@
       "genre": "trong_sinh",
       "book_number": 8,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 2,
+      "current_episode": 3,
       "characters": [
-        "Lan - Người vợ trọng sinh thông minh",
-        "Hùng - Người chồng gánh nợ phá sản",
-        "Mai - Tiểu tam mưu mô bị bóc phốt",
-        "Lục Cường - Bí ẩn quyền lực"
+        "Lan - Người vợ trọng sinh",
+        "Hùng - Người chồng phá sản",
+        "Mai - Tiểu tam",
+        "Lục Cường - Đối tác bí ẩn",
+        "Mai Anh - Chị họ chủ mưu"
       ],
-      "plot_summary": "Trong Tập 2, Lan bắt tay ngầm với Lục Cường để phô bày toàn bộ sự thật về đứa con trong bụng Mai không phải của Hùng. Hùng phát điên đánh Mai và bị cảnh sát bắt giữ, cả hai hoàn toàn sụp đổ. Tuy nhiên, Lục Cường trao cho Lan bằng chứng cho thấy kẻ đứng sau chỉ đạo việc sát hại cô kiếp trước chính là người chị họ thân thiết.",
-      "last_cliffhanger": "Lục Cường đưa tấm ảnh chứng minh người chị họ thân thiết của Lan mới chính là kẻ chủ mưu thực sự ra lệnh giết Lan kiếp trước.",
+      "plot_summary": "Lan biết được Mai Anh là kẻ chủ mưu sát hại mình kiếp trước thông qua bằng chứng từ Lục Cường. Cô bắt đầu tâm lý chiến với Mai Anh ngay tại nhà. Tuy nhiên, khi lật được một lá bài, cô bàng hoàng nhận ra sau lưng Mai Anh còn một kẻ đứng đầu quyền lực hơn đang theo dõi mình.",
+      "last_cliffhanger": "Một người đàn ông lạ mặt xuất hiện chặn đường Lan, tiết lộ rằng Mai Anh chỉ là con cờ và mạng sống của Lan đang nằm trong tầm ngắm của một kẻ máu mặt hơn.",
       "history": [
         {
           "book": 1,
@@ -200,6 +201,11 @@
           "book": 8,
           "episode": 2,
           "title": "Trọng Sinh Báo Thù Tập 2: Cú Lật Kèo Đêm Chung Kết Khiến Mối Tình Bất Chính Sụp Đổ"
+        },
+        {
+          "book": 8,
+          "episode": 3,
+          "title": "Vực Thẳm Lòng Tham: Chị Họ Là Kẻ Sát Nhân Kiếp Trước - Tập 3"
         }
       ]
     },
