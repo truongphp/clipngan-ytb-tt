@@ -4,17 +4,12 @@
     "trong_sinh": {
       "name": "Trọng Sinh Báo Thù & Tiểu Tam",
       "genre": "trong_sinh",
-      "book_number": 8,
+      "book_number": 9,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 4,
-      "characters": [
-        "Lan - Vợ trọng sinh",
-        "Hùng - Chồng phá sản",
-        "Mai - Tiểu tam",
-        "Lục Cường - Đối tác bí ẩn"
-      ],
-      "plot_summary": "Lan đối mặt với kẻ lạ mặt và biết được mình đang bị theo dõi bởi một thế lực đứng sau Mai Anh. Tại nhà, cô quyết định vạch trần Mai Anh trước mặt Hùng. Ngay lúc đó, Lục Cường xuất hiện với thân phận thật là kẻ cầm đầu, biến đêm giao thừa thành một cái bẫy chết người.",
-      "last_cliffhanger": "Lục Cường chính là kẻ đứng sau tất cả và đang nắm giữ bằng chứng về sự trọng sinh của Lan. Liệu cô có thể thoát khỏi căn biệt thự đang bị vây hãm?",
+      "current_episode": 0,
+      "characters": [],
+      "plot_summary": "",
+      "last_cliffhanger": "",
       "history": [
         {
           "book": 1,
@@ -210,6 +205,11 @@
           "book": 8,
           "episode": 4,
           "title": "Trọng Sinh Báo Thù: Kẻ Đứng Sau Lưng Mai Anh Là Ai? - Tập 4"
+        },
+        {
+          "book": 8,
+          "episode": 5,
+          "title": "Trọng Sinh Báo Thù: Lật Mặt Kẻ Cầm Đầu Đêm Giao Thừa - Tập 5 (Kết)"
         }
       ]
     },
