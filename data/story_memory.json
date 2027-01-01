@@ -6,10 +6,14 @@
       "genre": "trong_sinh",
       "book_number": 9,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 0,
-      "characters": [],
-      "plot_summary": "",
-      "last_cliffhanger": "",
+      "current_episode": 1,
+      "characters": [
+        "Hạnh - người vợ trọng sinh báo thù",
+        "Tuấn - người chồng đạo mạo tham lam",
+        "Lan - em gái nuôi tiểu tam thâm độc"
+      ],
+      "plot_summary": "Hạnh trọng sinh về thời điểm ba năm trước khi bị tai nạn thảm khốc. Ngay trong đêm trở về, chồng cô là Tuấn cùng em nuôi Lan ép cô ký giấy ủy quyền bán căn nhà ba mươi tỷ. Hạnh dùng mưu mẹo luật sư chặn đứng âm mưu này. Đêm đó, cô lén vào phòng Lan và phát hiện giấy khám thai cùng bức thư tiết lộ kế hoạch đầu độc cô của Tuấn.",
+      "last_cliffhanger": "Hạnh phát hiện bức thư Tuấn lên kế hoạch đầu độc cô bằng trà sen, ngay lúc đó tiếng bước chân của Tuấn đang tiến sát cửa phòng ngủ của Lan.",
       "history": [
         {
           "book": 1,
@@ -210,6 +214,11 @@
           "book": 8,
           "episode": 5,
           "title": "Trọng Sinh Báo Thù: Lật Mặt Kẻ Cầm Đầu Đêm Giao Thừa - Tập 5 (Kết)"
+        },
+        {
+          "book": 9,
+          "episode": 1,
+          "title": "Tập 1: Trọng Sinh Ngay Đêm Chồng Cùng Cô Em Nuôi Lừa Ký Giấy Bán Nhà"
         }
       ]
     },
