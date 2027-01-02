@@ -6,14 +6,14 @@
       "genre": "trong_sinh",
       "book_number": 9,
       "book_title": "Trọng Sinh Báo Thù & Tiểu Tam",
-      "current_episode": 1,
+      "current_episode": 2,
       "characters": [
-        "Hạnh - người vợ trọng sinh báo thù",
-        "Tuấn - người chồng đạo mạo tham lam",
-        "Lan - em gái nuôi tiểu tam thâm độc"
+        "Hạnh - Người vợ trọng sinh đầy bản lĩnh",
+        "Tuấn - Người chồng tham lam, thủ đoạn",
+        "Lan - Em nuôi tiểu tam mưu mô"
       ],
-      "plot_summary": "Hạnh trọng sinh về thời điểm ba năm trước khi bị tai nạn thảm khốc. Ngay trong đêm trở về, chồng cô là Tuấn cùng em nuôi Lan ép cô ký giấy ủy quyền bán căn nhà ba mươi tỷ. Hạnh dùng mưu mẹo luật sư chặn đứng âm mưu này. Đêm đó, cô lén vào phòng Lan và phát hiện giấy khám thai cùng bức thư tiết lộ kế hoạch đầu độc cô của Tuấn.",
-      "last_cliffhanger": "Hạnh phát hiện bức thư Tuấn lên kế hoạch đầu độc cô bằng trà sen, ngay lúc đó tiếng bước chân của Tuấn đang tiến sát cửa phòng ngủ của Lan.",
+      "plot_summary": "Hạnh lật ngược thế cờ ngay trong đêm bằng cách phơi bày bằng chứng ngoại tình và âm mưu đầu độc của Tuấn và Lan. Cô tuyên bố đã chuyển nhượng tài sản và nắm thóp cả hai. Tuấn rơi vào cảnh trắng tay và hoảng loạn. Tập phim kết thúc khi một nhân vật bí ẩn xuất hiện với những bằng chứng đắt giá hơn, đe dọa đẩy Lan vào đường cùng.",
+      "last_cliffhanger": "Một người đàn ông lạ mặt bất ngờ xuất hiện với xấp ảnh nóng của Lan, khiến cả Tuấn và ả tiểu tam đều chết lặng, báo hiệu một đòn giáng mạnh hơn trong buổi họp cổ đông ngày mai.",
       "history": [
         {
           "book": 1,
@@ -219,6 +219,11 @@
           "book": 9,
           "episode": 1,
           "title": "Tập 1: Trọng Sinh Ngay Đêm Chồng Cùng Cô Em Nuôi Lừa Ký Giấy Bán Nhà"
+        },
+        {
+          "book": 9,
+          "episode": 2,
+          "title": "Tập 2: Đêm Trà Sen Chết Chóc và Màn Lật Mặt Cực Gắt tại Biệt Thự"
         }
       ]
     },
